@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Mark Rainiel G. Laguilles, a CIT 240 student and aspiring developer.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="icon" href="data:,">
+  <title>Mark Rainiel G. Laguilles | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Mark Rainiel Laguilles home">
+        <span class="brand-mark">ML<span>.</span></span>
+        <span class="brand-name">MARK RAINIEL<span> / PORTFOLIO</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu"
+              aria-expanded="false" aria-controls="primary-menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="primary-menu">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#capstone">CIT 240</a>
+        <a class="nav-link nav-contact" href="#contact">Let's talk <span>↗</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle color theme">
+          <span class="theme-icon" aria-hidden="true">☼</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section container" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> CIT 240 STUDENT <span class="eyebrow-line"></span> PORTFOLIO 2026</p>
+        <h1 id="hero-title">Building ideas<br>into <span class="gradient-text">digital</span><br>experiences<span class="accent">.</span></h1>
+        <p class="hero-description">
+          Hi, I'm <strong>Mark Rainiel G. Laguilles</strong> — a student developer
+          learning to turn thoughtful ideas into useful, accessible, and engaging web experiences.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#contact">Get in touch <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta">
+          <div><span class="meta-number">01</span><span>Curious by nature</span></div>
+          <div><span class="meta-number">02</span><span>Focused on learning</span></div>
+          <div><span class="meta-number">03</span><span>Built with purpose</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Decorative developer workspace illustration">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div class="code-window">
+          <div class="window-top">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>hello-world.js</span>
+            <span class="window-lock">⌘</span>
+          </div>
+          <div class="code-content" aria-hidden="true">
+            <p><span class="line-no">01</span><span class="code-purple">const</span> developer = {</p>
+            <p><span class="line-no">02</span>&nbsp;&nbsp;name: <span class="code-green">'Mark Rainiel'</span>,</p>
+            <p><span class="line-no">03</span>&nbsp;&nbsp;course: <span class="code-green">'CIT 240'</span>,</p>
+            <p><span class="line-no">04</span>&nbsp;&nbsp;mindset: <span class="code-green">'always learning'</span>,</p>
+            <p><span class="line-no">05</span>&nbsp;&nbsp;building: <span class="code-blue">'what comes next'</span></p>
+            <p><span class="line-no">06</span>};</p>
+            <p class="code-spacer"><span class="line-no">07</span></p>
+            <p><span class="line-no">08</span><span class="code-purple">function</span> <span class="code-yellow">create</span>() {</p>
+            <p><span class="line-no">09</span>&nbsp;&nbsp;<span class="code-purple">return</span> ideas.<span class="code-yellow">build</span>();</p>
+            <p><span class="line-no">10</span>}</p>
+            <p class="code-cursor"><span class="line-no">11</span><span></span></p>
+          </div>
+          <div class="window-footer"><span><i></i> All systems learning</span><span>UTF-8&nbsp; · &nbsp;JavaScript</span></div>
+        </div>
+        <div class="floating-chip chip-html"><b>5</b><span>HTML</span></div>
+        <div class="floating-chip chip-css"><b>✳</b><span>CSS</span></div>
+        <div class="floating-chip chip-js"><b>JS</b><span>JavaScript</span></div>
+        <span class="visual-cross cross-one">✳</span>
+        <span class="visual-cross cross-two">+</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO DISCOVER</a>
+    </section>
+
+    <section class="about-section section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="section-intro">
+          <p class="eyebrow">01 / ABOUT ME</p>
+          <h2 id="about-title">A little about<br><span class="muted-heading">who I am.</span></h2>
+          <div class="profile-frame">
+            <img src="assets/img1.png" alt="Portrait of Mark Rainiel G. Laguilles">
+            <span class="profile-tag">STUDENT DEVELOPER</span>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="large-copy">I believe good technology starts with <span class="text-highlight">curiosity</span>, grows through practice, and makes a difference when it solves real problems.</p>
+          <p>I'm <strong>Mark Rainiel G. Laguilles</strong>, currently taking CIT 240. This portfolio is my space to document what I'm learning, present projects I'm proud of, and show how my skills develop over time.</p>
+          <p>My goal is to keep improving as a developer by building practical projects, learning modern web fundamentals, and creating digital experiences that are clear, responsive, and accessible.</p>
+          <div class="about-facts">
+            <div><span class="fact-label">CURRENT FOCUS</span><strong>Web Development</strong></div>
+            <div><span class="fact-label">COURSE</span><strong>CIT 240</strong></div>
+            <div><span class="fact-label">APPROACH</span><strong>Learn · Build · Improve</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section section container" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / WHAT I WORK WITH</p><h2 id="skills-title">Tools of the <span class="muted-heading">trade.</span></h2></div>
+        <p class="section-side-note">A growing toolkit built through coursework, practice, and hands-on projects.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-card-top"><span class="skill-icon">⌘</span><span class="skill-index">01</span></div>
+          <h3>Languages</h3>
+          <p>Writing the logic behind useful experiences.</p>
+          <div class="skill-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-card-top"><span class="skill-icon">◈</span><span class="skill-index">02</span></div>
+          <h3>Tools & workflow</h3>
+          <p>Building, testing, organizing, and improving.</p>
+          <div class="skill-tags"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Chrome DevTools</span></div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-card-top"><span class="skill-icon">▦</span><span class="skill-index">03</span></div>
+          <h3>Core concepts</h3>
+          <p>Fundamentals that make the web work better.</p>
+          <div class="skill-tags"><span>Responsive UI</span><span>Flexbox</span><span>CSS Grid</span><span>DOM</span><span>Accessibility</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects-section section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">03 / SELECTED WORK</p><h2 id="projects-title">Projects in <span class="muted-heading">progress.</span></h2></div>
+          <p class="section-side-note">Hands-on work that combines design, structure, accessibility, and interactivity.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-image project-image-one">
+              <img src="assets/project1.png" alt="WVSU Mission, Vision and Core Values preview screenshot">
+              <span class="project-number">PROJECT / 01</span>
+              <span class="project-image-label">PROJECT SCREENSHOT</span>
+            </div>
+            <div class="project-info">
+              <h3>WVSU Mission, Vision &amp; Core Values</h3>
+              <p>A website presenting the mission, vision, and core values of WVSU Lambunao Campus in a clear and accessible format.</p>
+              <div class="project-links"><a href="https://thriving-sable-a5891e.netlify.app/" class="project-link" target="_blank" rel="noopener noreferrer">View live project <span>↗</span></a></div>
+
+            </div>
+          </article>
+          <article class="project-card" data-category="course">
+            <div class="project-image project-image-two">
+              <img src="assets/project2.png" alt="Weather Forecast preview screenshot">
+              <span class="project-number">PROJECT / 02</span>
+              <span class="project-image-label">WEATHER FORECAST SCREENSHOT</span>
+            </div>
+            <div class="project-info">
+              <h3>Weather Forecast</h3>
+              <p>A weather forecast web application that presents weather information through an accessible and responsive interface.</p>
+              <div class="project-links"><a href="https://hackmak34.github.io/weather-forecast/" class="project-link" target="_blank" rel="noopener noreferrer">View live project <span>↗</span></a></div>
+            </div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-image project-image-three">
+              <img src="assets/project3.png" alt="Personal Portfolio preview screenshot">
+              <span class="project-number">PROJECT / 03</span>
+              <span class="project-image-label">PORTFOLIO SCREENSHOT</span>
+            </div>
+            <div class="project-info">
+              <h3>Personal Portfolio</h3>
+              <p>A personal website introducing my background, education, projects, photos, hobbies, and contact information in a clear and responsive layout.</p>
+              <div class="project-links"><a href="https://final-project-rain.netlify.app/" class="project-link" target="_blank" rel="noopener noreferrer">View live project <span>↗</span></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="capstone-section section container" id="capstone" aria-labelledby="capstone-title">
+      <div class="capstone-panel">
+        <div class="capstone-content">
+          <p class="eyebrow">04 / LEARNING JOURNEY</p>
+          <h2 id="capstone-title">From classwork<br>to <span class="gradient-text">real-world skills.</span></h2>
+          <a href="#contact" class="button button-outline">Discuss a project <span>↗</span></a>
+        </div>
+        <div class="milestone-list">
+          <div class="milestone">
+            <span class="milestone-dot"></span>
+            <div><span class="milestone-label">MILESTONE 01</span><h3>Web foundations</h3><p>Semantic HTML, page structure, and accessible content.</p></div>
+          </div>
+          <div class="milestone">
+            <span class="milestone-dot"></span>
+            <div><span class="milestone-label">MILESTONE 02</span><h3>Responsive interfaces</h3><p>CSS layout, responsive breakpoints, and visual design.</p></div>
+          </div>
+          <div class="milestone">
+            <span class="milestone-dot"></span>
+            <div><span class="milestone-label">MILESTONE 03</span><h3>Interactive experiences</h3><p>JavaScript, DOM interaction, and user-focused behavior.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-inner">
+        <p class="eyebrow">05 / GET IN TOUCH</p>
+        <h2 id="contact-title">Have an idea?<br><span class="gradient-text">Let's connect.</span></h2>
+        <p>I'm open to learning opportunities, collaboration, and conversations about technology and development.</p>
+        <a class="contact-email" href="mailto:markrainielgallegolaguilles@gmail.com">markrainielgallegolaguilles@gmail.com <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">ML<span>.</span></span><span class="brand-name">MARK RAINIEL LAGUILLES<span> / PORTFOLIO</span></span></a>
+      <p>Designed & built with care by Mark Rainiel G. Laguilles.</p>
+      <a href="#top" class="back-top">BACK TO TOP ↑</a>
+      <span class="copyright">© <span id="current-year">2026</span> ALL RIGHTS RESERVED</span>
+    </div>
+  </footer>
+</body>
+</html>
